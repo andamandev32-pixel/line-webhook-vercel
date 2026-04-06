@@ -1,0 +1,13 @@
+{
+  "name": "line-webhook-vercel",
+  "version": "1.0.0",
+  "description": "LINE OA Webhook on Vercel Serverless Functions",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
